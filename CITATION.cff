@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Inkenbrandt"
+  given-names: "Paul"
+  orcid: "https://orcid.org/0000-0002-9194-5936"
+- family-names: "Menuz"
+  given-names: "Diane"
+title: "soil_heat"
+version: 0.1.4
+doi: 10.5281/zenodo.1234
+date-released: 2026-12-22
+url: "https://github.com/inkenbrandt/soil_heat"
