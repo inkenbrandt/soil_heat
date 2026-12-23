@@ -10,6 +10,9 @@ Soil Heat
         :target: https://soil-heat.readthedocs.io/en/latest/?version=latest
         :alt: Documentation Status
 
+.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.25541508.svg
+        :target: https://doi.org/10.5281/zenodo.25541508
+
 
 A Python library for calculating soil heat flux using various scientific models.
 
